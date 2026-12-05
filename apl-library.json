@@ -1,0 +1,20 @@
+{
+  "name": "aplr",
+  "package": "aplr",
+  "version": "1.0.0",
+  "title": "مكتبة aplr — مكتبة aplr للغة APL للغة APL",
+  "description": "مكتبة aplr للغة APL. كلمات عربية للغة APL تلف حزمة aplr.",
+  "entry": "aplr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aplr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aplr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aplr"
+}
