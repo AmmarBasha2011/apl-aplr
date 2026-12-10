@@ -3,7 +3,7 @@
  "package": "aplr",
  "version": "1.0.0",
  "title": "مكتبة aplr للغة APL",
- "description": "مكتبة aplr للغة APL. كلمات عربية للغة APL تلف حزمة aplr.",
+ "description": "انحدار خطي متعدد القطع تلقائياً بأسماء عربية: ضبط الموديل والتنبؤ بالقيم والاحتمالات.",
  "entry": "aplr_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
